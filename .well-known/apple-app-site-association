@@ -1,0 +1,25 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "NZDV3AFAEG.com.avishloo.spill",
+        "appIDs": [
+          "NZDV3AFAEG.com.avishloo.spill"
+        ],
+        "paths": [
+          "/spill/c",
+          "/spill/c/*"
+        ],
+        "components": [
+          {
+            "/": "/spill/c"
+          },
+          {
+            "/": "/spill/c/*"
+          }
+        ]
+      }
+    ]
+  }
+}
