@@ -1,13 +1,12 @@
 [
   {
-    "relation": [
-      "delegate_permission/common.handle_all_urls"
-    ],
+    "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
       "package_name": "com.avishloo.spill",
       "sha256_cert_fingerprints": [
-        "PASTE:THE:PLAY:APP:SIGNING:KEY:SHA-256:HERE"
+        "8B:51:35:C6:0E:BA:37:D7:9C:35:F6:47:FE:5D:A9:D5:3E:FD:76:DE:17:E6:DF:6B:97:B0:0D:C1:5B:90:C4:DE",
+        "E6:4C:C9:5D:C0:21:81:C3:85:2A:0F:7A:EA:9E:61:CB:29:18:AC:1A:95:22:DC:4D:62:EF:D9:CA:F9:19:12:B3"
       ]
     }
   }
